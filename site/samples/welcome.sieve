@@ -54,7 +54,7 @@ if header :matches "From" "* <*>" {
 }
 
 # People in your address book are flagged as important.
-if address :all :list "from" "addrbook:default" {
+if address :all :list "from" ":addrbook:default" {
     addflag "\\Flagged";
 }
 

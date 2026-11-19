@@ -4,7 +4,10 @@
     "title": "Welcome tour",
     "description": "Duplicates, spam, lists, flags, MIME footers and vacation in one script.",
     "scripts": [{ "name": "main", "file": "welcome.sieve" }],
-    "messages": [{ "name": "q3-report.eml", "file": "welcome.eml" }]
+    "messages": [{ "name": "q3-report.eml", "file": "welcome.eml" }],
+    "settings": {
+      "lists": [{ "name": ":addrbook:default", "values": ["boss@example.org", "friend@example.net"] }]
+    }
   },
   {
     "id": "lists",

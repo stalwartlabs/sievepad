@@ -79,7 +79,7 @@ export const TAGS = {
   regex: "Regular expression match. Captures go to `${1}`, `${2}`... Requires \"regex\".",
   value: "Relational comparison: \"gt\", \"ge\", \"lt\", \"le\", \"eq\" or \"ne\". Requires \"relational\".",
   count: "Compares the number of values. Requires \"relational\".",
-  list: "Matches against an external list, such as \"addrbook:default\". Requires \"extlists\".",
+  list: "Matches against an external list, such as \":addrbook:default\". Requires \"extlists\".",
   comparator: "Sets the comparator: \"i;ascii-casemap\" (default), \"i;octet\" or \"i;ascii-numeric\".",
   all: "Compares the whole address.",
   localpart: "Compares the part before the @.",
