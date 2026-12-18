@@ -1,16 +1,16 @@
 Sievepad
-Copyright (c) 2026 Stalwart Labs LLC. All rights reserved.
+Copyright (c) 2026 Stalwart Labs. All rights reserved.
 
 This repository and everything in it, including the source code, scripts,
 stylesheets, markup, sample files, documentation and the compiled
 WebAssembly bundle (together, the "Software"), are proprietary to Stalwart
-Labs LLC and are protected by copyright and other intellectual property laws.
+Labs and are protected by copyright and other intellectual property laws.
 The Software is made publicly visible for transparency only. Visibility does
 not grant any license.
 
 1. Permitted use
 
-   You may view the Software on the hosting platform where Stalwart Labs LLC
+   You may view the Software on the hosting platform where Stalwart Labs
    publishes it, and you may use the hosted service at https://sievepad.com
    through a web browser for its intended purpose.
 
@@ -20,7 +20,7 @@ not grant any license.
 2. Restrictions
 
    Except as expressly permitted in section 1 or in a separate written
-   agreement signed by Stalwart Labs LLC, you may not, in whole or in part:
+   agreement signed by Stalwart Labs, you may not, in whole or in part:
 
    a. copy, reproduce, download for redistribution or mirror the Software;
    b. modify, translate, adapt or create derivative works of the Software;
@@ -39,13 +39,13 @@ not grant any license.
 3. Contributions
 
    By submitting a contribution (such as a pull request or patch) you grant
-   Stalwart Labs LLC a perpetual, worldwide, irrevocable, royalty-free license
+   Stalwart Labs a perpetual, worldwide, irrevocable, royalty-free license
    to use, modify, sublicense and distribute your contribution under any terms,
    and you confirm that you have the right to grant this license.
 
 4. Trademarks
 
-   "Stalwart" are trademarks of Stalwart Labs LLC. Nothing in
+   "Stalwart" are trademarks of Stalwart Labs. Nothing in
    this notice grants any right to use them.
 
 5. Third-party components
@@ -65,7 +65,7 @@ not grant any license.
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-   STALWART LABS LLC BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   STALWART LABS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
 
 For licensing inquiries, contact hello@stalw.art.
